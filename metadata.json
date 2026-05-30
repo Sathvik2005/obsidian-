@@ -1,0 +1,9 @@
+{
+  "name": "Aethera",
+  "description": "Enterprise AI Interview Intelligence & Recruitment Orchestration Platform",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
